@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="ko" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>아스텔리아 · 별빛 군도 자캐 커뮤니티</title>
+<meta name="claude:search" content="자캐(OC) 커뮤니티 아스텔리아의 공개 홍보 홈페이지. 세계관 설명, 관리진 캐릭터 프로필, 신청서 양식을 한 페이지에서 볼 수 있다. 밤하늘에 떠 있는 섬들이 천천히 움직이는 판타지 분위기이며, 이미지 자리는 비워 둔 예시 페이지.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🌌</text></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Gowun+Batang:wght@400;700&family=Noto+Sans+KR:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#0f1224;--bg2:#171b36;--card:#1c2142;--line:#2e3563;
+  --text:#e9ecf8;--sub:#a9b0d0;--accent:#7fd1c7;--accent2:#e58fa6;--on-accent:#0f1224;
+  --serif:"Gowun Batang","Nanum Myeongjo",Georgia,serif;
+  --sans:"Noto Sans KR","Apple SD Gothic Neo","Malgun Gothic",system-ui,sans-serif;
+  color-scheme:dark;
+  box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);
+}
+@media (prefers-color-scheme:light){
+  :root:not([data-theme="dark"]){--bg:#f3f4fb;--bg2:#e8eaf7;--card:#ffffff;--line:#cfd3ec;--text:#1a1e3b;--sub:#555c85;--accent:#1f8f84;--accent2:#c2476a;--on-accent:#ffffff;color-scheme:light}
+}
+:root[data-theme="light"]{--bg:#f3f4fb;--bg2:#e8eaf7;--card:#ffffff;--line:#cfd3ec;--text:#1a1e3b;--sub:#555c85;--accent:#1f8f84;--accent2:#c2476a;--on-accent:#ffffff;color-scheme:light}
+:root[data-theme="dark"]{color-scheme:dark}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth;scroll-padding-top:calc(64px + env(safe-area-inset-top,0px));height:100%}
+body{background:var(--bg);color:var(--text);font:400 16px/1.75 var(--sans);overflow-x:hidden;min-height:100%}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--bg);z-index:60}
+a{color:inherit}
+:focus-visible{outline:2px solid var(--accent);outline-offset:3px;border-radius:4px}
+.wrap{max-width:1040px;margin:0 auto;padding:0 22px}
+h1,h2,h3{font-family:var(--serif);font-weight:700;line-height:1.3}
+h2{font-size:clamp(26px,4vw,36px);margin-bottom:12px}
+.lead{color:var(--sub);max-width:60ch}
+section{padding:92px 0}
+
+nav{position:fixed;top:env(safe-area-inset-top,0px);left:0;right:0;z-index:50;background:color-mix(in srgb,var(--bg) 82%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;align-items:center;justify-content:space-between;height:60px}
+.logo{font-family:var(--serif);font-weight:700;font-size:19px;text-decoration:none}
+.menu{display:flex;gap:26px}
+.menu a{text-decoration:none;color:var(--sub);font-size:15px;transition:color .3s}
+.menu a:hover{color:var(--text)}
+.burger{display:none;background:none;border:1px solid var(--line);color:var(--text);border-radius:8px;width:42px;height:42px;font-size:18px;cursor:pointer}
+@media(max-width:640px){
+  .burger{display:block}
+  .menu{display:none;position:absolute;top:60px;left:0;right:0;flex-direction:column;gap:0;background:var(--bg);border-bottom:1px solid var(--line)}
+  .menu.open{display:flex}
+  .menu a{padding:15px 22px;border-top:1px solid var(--line)}
+}
+
+/* hero */
+.hero{position:relative;min-height:100vh;min-height:100svh;display:flex;align-items:center;padding:120px 0 80px;overflow:hidden;background:radial-gradient(ellipse at 70% 20%,#2a2f66 0%,transparent 55%),var(--bg)}
+@media(prefers-color-scheme:light){:root:not([data-theme="dark"]) .hero{background:radial-gradient(ellipse at 70% 20%,#cfd6ff 0%,transparent 55%),var(--bg)}}
+.stars{position:absolute;inset:0;pointer-events:none}
+.stars i{position:absolute;width:3px;height:3px;border-radius:50%;background:var(--text);opacity:.5;animation:tw 4s ease-in-out infinite}
+@keyframes tw{0%,100%{opacity:.15}50%{opacity:.9}}
+.isle{position:absolute;pointer-events:none;animation:drift 14s ease-in-out infinite}
+.isle b{display:block;background:linear-gradient(var(--accent),#3a7f87);border-radius:50% 50% 12% 12%/60% 60% 40% 40%;height:22%;width:100%}
+.isle s{display:block;margin:-2px auto 0;width:62%;height:78px;background:linear-gradient(#4a4f87,transparent);clip-path:polygon(0 0,100% 0,60% 100%,40% 100%);opacity:.75}
+.isle.a{right:8%;top:20%;width:230px;animation-duration:15s}
+.isle.b{right:30%;top:58%;width:130px;animation-duration:11s;animation-delay:-4s;opacity:.8}
+.isle.c{right:3%;top:66%;width:90px;animation-duration:13s;animation-delay:-7s;opacity:.6}
+@keyframes drift{0%,100%{transform:translateY(0) rotate(-1deg)}50%{transform:translateY(-22px) rotate(1.5deg)}}
+@media(max-width:700px){.isle.a{width:150px;top:14%}.isle.b{right:6%;top:72%}.isle.c{display:none}}
+.hero .wrap{position:relative;z-index:2}
+.hero h1{font-size:clamp(44px,9vw,92px);letter-spacing:.02em;animation:rise 1.2s cubic-bezier(.2,.7,.2,1) both}
+.hero .sub{font-family:var(--serif);font-size:clamp(18px,2.6vw,24px);color:var(--sub);margin:18px 0 34px;max-width:28ch;animation:rise 1.2s .25s cubic-bezier(.2,.7,.2,1) both}
+.hero .btns{display:flex;gap:12px;flex-wrap:wrap;animation:rise 1.2s .5s cubic-bezier(.2,.7,.2,1) both}
+@keyframes rise{from{opacity:0;transform:translateY(26px)}to{opacity:1;transform:none}}
+.btn{display:inline-block;padding:13px 24px;border-radius:999px;border:1px solid var(--accent);text-decoration:none;font-weight:500;cursor:pointer;font-family:var(--sans);font-size:15px;transition:transform .3s,background .3s,color .3s}
+.btn.fill{background:var(--accent);color:var(--on-accent)}
+.btn.line{background:transparent;color:var(--accent)}
+.btn:hover{transform:translateY(-2px)}
+.btn.line:hover{background:var(--accent);color:var(--on-accent)}
+
+/* world */
+.world{background:var(--bg2)}
+.kw{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:16px;margin:34px 0}
+.kw div{padding:20px;border-left:3px solid var(--accent);background:var(--card)}
+.kw h3{font-size:18px;margin-bottom:6px}
+.kw p{color:var(--sub);font-size:14.5px;line-height:1.65}
+.tabs{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:18px}
+.tabs button{background:none;border:1px solid var(--line);color:var(--sub);padding:9px 18px;border-radius:999px;cursor:pointer;font:500 14.5px var(--sans);transition:all .3s}
+.tabs button[aria-selected="true"]{background:var(--accent2);border-color:var(--accent2);color:var(--on-accent)}
+.panel{display:none;grid-template-columns:1fr 1fr;gap:26px;align-items:center}
+.panel.on{display:grid;animation:fade .5s both}
+@keyframes fade{from{opacity:0}to{opacity:1}}
+.panel p{color:var(--sub)}
+.ph{background:var(--card);border:1px dashed var(--line);border-radius:14px;aspect-ratio:4/3;display:flex;align-items:center;justify-content:center;color:var(--sub);font-size:13px}
+@media(max-width:700px){.panel.on{grid-template-columns:1fr}}
+
+/* staff */
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:76px 22px;margin-top:84px}
+.card{position:relative;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:0 0 16px;text-align:center;cursor:pointer;color:inherit;font:inherit;transform-origin:50% -60px;transition:border-color .35s,box-shadow .35s}
+.card::before{content:"";position:absolute;left:50%;top:-64px;width:16px;height:64px;transform:translateX(-50%);background:linear-gradient(var(--accent2),color-mix(in srgb,var(--accent2) 70%,#000));border-radius:2px 2px 0 0}
+.card:hover,.card:focus-visible{border-color:var(--accent);box-shadow:0 16px 30px -14px rgba(0,0,0,.55);animation:swing 1.4s ease-in-out}
+@keyframes swing{0%{rotate:0deg}25%{rotate:3deg}55%{rotate:-2deg}80%{rotate:1deg}100%{rotate:0deg}}
+.slot{position:absolute;top:10px;left:50%;width:56px;height:10px;transform:translateX(-50%);border-radius:6px;background:var(--bg);box-shadow:inset 0 2px 3px rgba(0,0,0,.45)}
+.bhead{background:var(--accent);color:var(--on-accent);padding:30px 0 9px;border-radius:13px 13px 0 0;font-size:12.5px;font-weight:700;letter-spacing:.12em}
+.card .ph{width:68%;margin:16px auto 14px;aspect-ratio:3/4;border-radius:8px}
+.card h3{font-size:20px}
+.card .role{color:var(--accent);font-size:13.5px}
+.card .no{color:var(--sub);font-size:12.5px;margin-top:4px;letter-spacing:.06em}
+.bar{height:22px;margin:14px 20px 0;opacity:.6;background:repeating-linear-gradient(90deg,var(--text) 0 2px,transparent 2px 4px,var(--text) 4px 5px,transparent 5px 8px,var(--text) 8px 11px,transparent 11px 13px)}
+.modal{position:fixed;inset:0;z-index:100;background:rgba(6,8,20,.7);display:none;align-items:center;justify-content:center;padding:20px}
+.modal.open{display:flex;animation:fade .3s both}
+.sheet{background:var(--card);border:1px solid var(--line);border-radius:18px;max-width:720px;width:100%;max-height:90vh;overflow:auto;padding:26px;display:grid;grid-template-columns:240px 1fr;gap:24px;position:relative;animation:pop .4s cubic-bezier(.2,.7,.2,1) both}
+@keyframes pop{from{opacity:0;transform:scale(.94)}to{opacity:1;transform:none}}
+.sheet .ph{aspect-ratio:3/4}
+.mbadge{border:1px solid var(--line);border-radius:12px;overflow:hidden;text-align:center;padding-bottom:14px;max-width:240px;align-self:start}
+.mbadge .ph{width:72%;margin:14px auto 10px}
+.mbadge .no{color:var(--sub);font-size:12.5px;letter-spacing:.06em}
+.sheet h3{font-size:26px}
+.sheet dl{margin-top:14px;display:grid;grid-template-columns:70px 1fr;gap:8px 12px;font-size:14.5px}
+.sheet dt{color:var(--accent)}
+.sheet dd{color:var(--sub)}
+.x{position:absolute;top:10px;right:12px;background:none;border:none;color:var(--text);font-size:26px;cursor:pointer;line-height:1}
+@media(max-width:620px){.sheet{grid-template-columns:1fr}.sheet .ph{max-width:200px}}
+
+/* form */
+.formbox{margin-top:30px;background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden;max-width:620px}
+.formbox header{padding:10px 18px;border-bottom:1px solid var(--line);color:var(--sub);font-size:13.5px;display:flex;justify-content:space-between}
+.formbox pre{padding:22px 20px;font:400 15px/2 var(--sans);white-space:pre-wrap;word-break:keep-all;user-select:all}
+.acts{display:flex;gap:12px;flex-wrap:wrap;margin-top:22px}
+footer{padding:46px 0 60px;border-top:1px solid var(--line);text-align:center;color:var(--sub);font-size:14px}
+footer .links{display:flex;gap:20px;justify-content:center;margin-bottom:14px}
+.rv{opacity:0;transform:translateY(18px);transition:opacity .8s,transform .8s}
+.rv.in{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<nav>
+  <div class="wrap">
+    <a class="logo" href="#top">아스텔리아</a>
+    <button class="burger" id="burger" aria-label="메뉴 열기" aria-expanded="false">☰</button>
+    <div class="menu" id="menu">
+      <a href="#world">세계관</a>
+      <a href="#staff">관리진</a>
+      <a href="#apply">신청서 양식</a>
+    </div>
+  </div>
+</nav>
+
+<header class="hero" id="top">
+  <div class="stars" id="stars"></div>
+  <div class="isle a"><b></b><s></s></div>
+  <div class="isle b"><b></b><s></s></div>
+  <div class="isle c"><b></b><s></s></div>
+  <div class="wrap">
+    <h1>아스텔리아</h1>
+    <p class="sub">밤하늘에 떠 있는 섬들, 그곳에서 각자의 캐릭터가 만납니다.</p>
+    <div class="btns">
+      <a class="btn fill" href="#world">세계관 보기</a>
+      <a class="btn line" href="#apply">신청서 양식 보기</a>
+    </div>
+  </div>
+</header>
+
+<section class="world" id="world">
+  <div class="wrap">
+    <h2 class="rv">별이 떨어진 뒤의 하늘</h2>
+    <p class="lead rv">오래전 하늘의 별이 부서져 땅을 떠났고, 조각들은 섬이 되어 허공에 떠올랐습니다. 사람들은 그 섬을 군도라 부르며 서로 항로를 이어 살아갑니다. 아스텔리아는 이 군도를 배경으로 자신의 캐릭터를 풀어내는 창작 커뮤니티입니다.</p>
+    <div class="kw rv">
+      <div><h3>별조각</h3><p>섬을 띄우는 동력입니다. 조각이 클수록 섬은 높이 뜨고, 사람들은 조각의 빛으로 밤길을 밝힙니다.</p></div>
+      <div><h3>항로</h3><p>섬과 섬을 잇는 빛의 길입니다. 항로를 지키는 사람들이 군도의 소식과 물자를 나릅니다.</p></div>
+      <div><h3>침묵의 안개</h3><p>군도 아래를 덮은 짙은 안개입니다. 누구도 그 밑에 무엇이 있는지 확실히 모릅니다.</p></div>
+    </div>
+    <div class="tabs rv" role="tablist">
+      <button role="tab" aria-selected="true" data-t="0">군도의 지역</button>
+      <button role="tab" aria-selected="false" data-t="1">세력</button>
+      <button role="tab" aria-selected="false" data-t="2">커뮤니티 규칙</button>
+    </div>
+    <div class="panel on" data-p="0">
+      <div><h3>세 개의 큰 섬</h3><p>중심 섬 ‘루멘’은 항구와 시장이 모이는 곳입니다. 동쪽의 ‘세이지’는 숲과 약초로, 서쪽의 ‘카일’은 절벽 위 등대 마을로 알려져 있습니다. 작은 부유 섬들은 각자의 사연을 품은 채 흩어져 있어, 캐릭터의 고향으로 자유롭게 만들 수 있습니다.</p></div>
+      <div class="ph">이미지 자리</div>
+    </div>
+    <div class="panel" data-p="1">
+      <div><h3>세 갈래의 뜻</h3><p>항로를 관리하는 ‘등대회’, 별조각을 연구하는 ‘기록원’, 어디에도 속하지 않고 떠도는 ‘바람길 무리’가 있습니다. 소속은 필수가 아니며, 무소속으로도 충분히 이야기를 시작할 수 있습니다.</p></div>
+      <div class="ph">이미지 자리</div>
+    </div>
+    <div class="panel" data-p="2">
+      <div><h3>함께 지키는 약속</h3><p>서로의 캐릭터와 설정을 존중해 주세요. 타인의 캐릭터를 허락 없이 사건에 끌어들이지 않고, 무리한 전개는 미리 상의합니다. 불편한 내용은 사전에 안내해 주세요. 자세한 규칙은 가입 후 안내해 드립니다.</p></div>
+      <div class="ph">이미지 자리</div>
+    </div>
+  </div>
+</section>
+
+<section id="staff">
+  <div class="wrap">
+    <h2 class="rv">군도를 돌보는 사람들</h2>
+    <p class="lead rv">카드를 누르면 캐릭터의 상세 프로필을 볼 수 있어요.</p>
+    <div class="grid" id="grid"></div>
+  </div>
+</section>
+
+<section class="world" id="apply">
+  <div class="wrap">
+    <h2 class="rv">신청서 양식</h2>
+    <p class="lead rv">아래 양식을 복사해 빈칸을 채운 뒤, 신청 접수처로 보내 주세요. 이 페이지에서 직접 제출되지는 않습니다.</p>
+    <div class="formbox rv">
+      <header><span>신청서</span><span>복사해서 사용하세요</span></header>
+<pre id="formText">닉네임:
+연락처(디스코드 등):
+캐릭터 이름:
+캐릭터 나이/종족:
+캐릭터 설정 요약(3~5줄):
+참고 이미지(링크 가능):
+선호하는 지역·소속:
+커뮤니티 규칙 동의 여부(예/아니오):</pre>
+    </div>
+    <div class="acts">
+      <button class="btn fill" id="copy">양식 복사하기</button>
+      <a class="btn line" href="#apply" id="goto">신청 접수처로 이동 (링크 연결 예정)</a>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="links"><a href="#top">디스코드</a><a href="#top">트위터</a><a href="#top">문의</a></div>
+  <p>© 2026 아스텔리아. 모든 캐릭터의 저작권은 각 작성자에게 있습니다.</p>
+</footer>
+
+<div class="modal" id="modal" aria-hidden="true">
+  <div class="sheet" role="dialog" aria-modal="true" aria-labelledby="mName">
+    <button class="x" id="close" aria-label="닫기">×</button>
+    <div class="mbadge"><div class="bhead" style="padding-top:12px">아스텔리아 관리진증</div><div class="ph">사진</div><div class="no" id="mNo"></div><div class="bar"></div></div>
+    <div>
+      <h3 id="mName"></h3>
+      <p class="role" id="mRole" style="color:var(--accent)"></p>
+      <dl id="mDl"></dl>
+    </div>
+  </div>
+</div>
+
+<script>
+const staff=[
+ {n:"루미에르",r:"군도 의장",s:"등대회를 이끄는 온화한 지도자.",d:{"외형":"은빛 단발, 금빛 눈, 낡은 등대지기 외투","성격":"침착하고 다정하지만 결정은 단호하다","설정":"별조각 한 줄기를 심장 곁에 지닌 채 태어났다","관계":"기록관 세이렌과 오랜 동료"}},
+ {n:"카엘",r:"항로 관리관",s:"빛의 길을 지키는 말수 적은 항해사.",d:{"외형":"검은 장발, 바람에 닳은 청색 망토","성격":"무뚝뚝하지만 약속은 반드시 지킨다","설정":"안개 속에서 돌아온 유일한 항해사","관계":"의장 루미에르를 믿고 따른다"}},
+ {n:"세이렌",r:"기록관",s:"군도의 모든 이야기를 적어 두는 사람.",d:{"외형":"보랏빛 곱슬머리, 잉크가 묻은 장갑","성격":"호기심이 많고 수다스럽다","설정":"잊힌 섬의 이름을 모두 외우고 있다","관계":"신입 참가자들의 안내를 맡는다"}},
+ {n:"오르카",r:"심사 담당",s:"신청서를 읽고 새 얼굴을 맞이하는 문지기.",d:{"외형":"짙은 청록 머리, 둥근 안경, 큰 모자","성격":"꼼꼼하고 유머가 있다","설정":"바람길 무리 출신으로 군도를 가장 많이 떠돌았다","관계":"세이렌과 함께 신입 안내를 한다"}}
+];
+const grid=document.getElementById("grid");
+staff.forEach((p,i)=>{
+  const b=document.createElement("button");b.className="card rv";b.type="button";
+  b.innerHTML=`<span class="slot"></span><div class="bhead">아스텔리아 관리진증</div><div class="ph">사진</div><h3>${p.n}</h3><div class="role">${p.r}</div><div class="no">NO. AST-00${i+1}</div><div class="bar"></div>`;
+  b.addEventListener("click",()=>openM(i));grid.appendChild(b);
+});
+const modal=document.getElementById("modal");let lastBtn=null;
+function openM(i){
+  const p=staff[i];lastBtn=document.activeElement;
+  document.getElementById("mName").textContent=p.n;
+  document.getElementById("mRole").textContent=p.r;
+  document.getElementById("mNo").textContent="NO. AST-00"+(i+1);
+  document.getElementById("mDl").innerHTML=Object.entries(p.d).map(([k,v])=>`<dt>${k}</dt><dd>${v}</dd>`).join("");
+  modal.classList.add("open");modal.setAttribute("aria-hidden","false");document.getElementById("close").focus();
+}
+function closeM(){modal.classList.remove("open");modal.setAttribute("aria-hidden","true");if(lastBtn)lastBtn.focus()}
+document.getElementById("close").onclick=closeM;
+modal.addEventListener("click",e=>{if(e.target===modal)closeM()});
+document.addEventListener("keydown",e=>{if(e.key==="Escape")closeM()});
+
+document.querySelectorAll(".tabs button").forEach(b=>b.addEventListener("click",()=>{
+  document.querySelectorAll(".tabs button").forEach(x=>x.setAttribute("aria-selected",x===b));
+  document.querySelectorAll(".panel").forEach(p=>p.classList.toggle("on",p.dataset.p===b.dataset.t));
+}));
+
+const burger=document.getElementById("burger"),menu=document.getElementById("menu");
+burger.onclick=()=>{const o=menu.classList.toggle("open");burger.setAttribute("aria-expanded",o)};
+menu.querySelectorAll("a").forEach(a=>a.addEventListener("click",()=>{menu.classList.remove("open");burger.setAttribute("aria-expanded",false)}));
+
+const st=document.getElementById("stars");
+for(let i=0;i<46;i++){const s=document.createElement("i");s.style.left=Math.random()*100+"%";s.style.top=Math.random()*100+"%";s.style.animationDelay=(Math.random()*4)+"s";s.style.transform=`scale(${.5+Math.random()})`;st.appendChild(s)}
+
+const copyBtn=document.getElementById("copy");
+copyBtn.onclick=async()=>{
+  const t=document.getElementById("formText").textContent;let ok=false;
+  try{await navigator.clipboard.writeText(t);ok=true}catch(e){}
+  if(!ok){try{const a=document.createElement("textarea");a.value=t;a.style.position="fixed";a.style.opacity="0";document.body.appendChild(a);a.select();ok=document.execCommand("copy");a.remove()}catch(e){}}
+  copyBtn.textContent=ok?"복사 완료!":"양식을 길게 눌러 직접 복사해 주세요";
+  setTimeout(()=>copyBtn.textContent="양식 복사하기",2200);
+};
+
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add("in");io.unobserve(e.target)}}),{threshold:.15});
+document.querySelectorAll(".rv").forEach(el=>io.observe(el));
+</script>
+</body>
+</html>
